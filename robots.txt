@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anarosca70.github.io/sk-test-site-nowp/sitemap.xml
